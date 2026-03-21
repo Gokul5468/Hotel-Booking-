@@ -1,0 +1,30 @@
+# Node modules
+node_modules/
+**/node_modules/
+
+# Maven build output
+**/target/
+**/*.jar
+**/*.war
+**/*.class
+
+# Spring Boot logs
+*.log
+logs/
+
+# IDE files
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.DS_Store
+
+# Environment files
+*.env
+.env*
+application-local.properties
+application-secret.properties
+
+# OS files
+Thumbs.db
